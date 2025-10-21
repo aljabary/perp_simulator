@@ -1,8 +1,8 @@
 package converter
 
 import (
-	"golang-clean-architecture/internal/entity"
-	"golang-clean-architecture/internal/model"
+	"perp_simulator/internal/entity"
+	"perp_simulator/internal/model"
 )
 
 func UserToResponse(user *entity.User) *model.UserResponse {

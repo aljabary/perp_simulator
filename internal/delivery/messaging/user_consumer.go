@@ -2,7 +2,7 @@ package messaging
 
 import (
 	"encoding/json"
-	"golang-clean-architecture/internal/model"
+	"perp_simulator/internal/model"
 
 	"github.com/IBM/sarama"
 	"github.com/sirupsen/logrus"
@@ -25,7 +25,6 @@ func (c UserConsumer) Consume(message *sarama.ConsumerMessage) error {
 		return err
 	}
 
-	// TODO process event
 	c.Log.Infof("Received topic users with event: %v from partition %d", UserEvent, message.Partition)
 	return nil
 }

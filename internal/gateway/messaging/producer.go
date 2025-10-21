@@ -2,7 +2,7 @@ package messaging
 
 import (
 	"encoding/json"
-	"golang-clean-architecture/internal/model"
+	"perp_simulator/internal/model"
 
 	"github.com/IBM/sarama"
 	"github.com/sirupsen/logrus"

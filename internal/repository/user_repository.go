@@ -1,7 +1,7 @@
 package repository
 
 import (
-	"golang-clean-architecture/internal/entity"
+	"perp_simulator/internal/entity"
 
 	"github.com/sirupsen/logrus"
 	"gorm.io/gorm"
